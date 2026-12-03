@@ -271,7 +271,10 @@ Quizzy does not currently implement a separate administrator role.
 AI tools, including ChatGPT, were used to support the development of Quizzy.
 
 ### Andrew Tamez
-ChatGPT was used to help explain React concepts, assist with implementing and debugging frontend authentication, resolve Git merge conflicts, improve CSS styling, and prepare project documentation. Suggestions were reviewed and tested before being incorporated into the application.
+ChatGPT was used to help explain React concepts, assist with implementing and debugging frontend authentication, resolve Git merge conflicts, improve CSS styling, and prepare project documentation. Suggestions were reviewed and tested before being incorporated into the application.  
+
+### Jacob Zimmerhanzel  
+AI was used to help explain existing code so I could figure out how to use it for my portions of the frontend code.
 
 ### Other Team Members
 *Team members: Please add a brief description of any AI tools you used, what you used them for, and how you reviewed or tested the results. If you did not use AI, please indicate that.*
