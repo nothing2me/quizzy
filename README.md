@@ -276,6 +276,8 @@ ChatGPT was used to help explain React concepts, assist with implementing and de
 ### Jacob Zimmerhanzel  
 AI was used to help explain existing code so I could figure out how to use it for my portions of the frontend code.
 
+### Noah Wilborn
+AI was used to help explain project concept and understand how to develop its foundations, it also helped with bug fixing and resolving various sorts of friction with github, postgresql, and other supporting technologies.
 ### Other Team Members
 *Team members: Please add a brief description of any AI tools you used, what you used them for, and how you reviewed or tested the results. If you did not use AI, please indicate that.*
 
