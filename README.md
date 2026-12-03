@@ -278,8 +278,9 @@ AI was used to help explain existing code so I could figure out how to use it fo
 
 ### Noah Wilborn
 AI was used to help explain project concept and understand how to develop its foundations, it also helped with bug fixing and resolving various sorts of friction with github, postgresql, and other supporting technologies.
-### Other Team Members
-*Team members: Please add a brief description of any AI tools you used, what you used them for, and how you reviewed or tested the results. If you did not use AI, please indicate that.*
+
+### Bryce Spicer
+AI was used as a resource for understanding React, exploring implementation approaches, and troubleshooting issues with gameplay and database integration. I reviewed and implemented the suggested code changes and tested the functionality locally before committing my work.
 
 The team remains responsible for reviewing, integrating, and testing all project code and documentation.
 
